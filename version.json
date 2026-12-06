@@ -1,0 +1,57 @@
+{
+  "version": "1.0.7",
+  "sha256": "b5a6c0ee7ef88717a1a9411931a7bfdc1c681dfeed61403e44b206c0832a7ebd",
+  "file": "update.zip",
+  "parts": [
+    "update.zip.001",
+    "update.zip.002"
+  ],
+  "date": "2026-12-06T01:22:14.0192111Z",
+  "media": [
+    {
+      "name": "demo-2160p120-av1.mp4",
+      "sha256": "4bb2552a60264557c9e55eeafb2739936a22ae1ec217b4957ef3964ab2f731a5",
+      "size": 386269689,
+      "parts": [
+        "demo-2160p120-av1.mp4.001",
+        "demo-2160p120-av1.mp4.002",
+        "demo-2160p120-av1.mp4.003",
+        "demo-2160p120-av1.mp4.004",
+        "demo-2160p120-av1.mp4.005"
+      ]
+    },
+    {
+      "name": "demo-2160p120-vp9.webm",
+      "sha256": "23c29ac7355fca1f169be84e18bb9efda47f5df16dc1da4661a865028d90ea49",
+      "size": 498491363,
+      "parts": [
+        "demo-2160p120-vp9.webm.001",
+        "demo-2160p120-vp9.webm.002",
+        "demo-2160p120-vp9.webm.003",
+        "demo-2160p120-vp9.webm.004",
+        "demo-2160p120-vp9.webm.005",
+        "demo-2160p120-vp9.webm.006"
+      ]
+    },
+    {
+      "name": "demo-2160p60-h264.mp4",
+      "sha256": "4afdd5b5f745554781e717ff962e69bbd8ed0e773e0095fffcb359d9c869856f",
+      "size": 447499605,
+      "parts": [
+        "demo-2160p60-h264.mp4.001",
+        "demo-2160p60-h264.mp4.002",
+        "demo-2160p60-h264.mp4.003",
+        "demo-2160p60-h264.mp4.004",
+        "demo-2160p60-h264.mp4.005"
+      ]
+    },
+    {
+      "name": "demo.json",
+      "sha256": "90d596103178fe76ebe4bc0e5040f25569e0e08bcfa641014a97111a8c4062cb",
+      "size": 1721,
+      "parts": [
+        "demo.json.001"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+ "title": "Démo écrans gaming — vidéo originale",
+ "duration": 120,
+ "loop": true,
+ "variants": [
+  {
+   "file": "demo-2160p120-av1.mp4",
+   "codec": "av01.0.13M.10",
+   "width": 3840,
+   "height": 2160,
+   "fps": 120,
+   "hdr": false,
+   "bitrate": 25751312
+  },
+  {
+   "file": "demo-2160p120-vp9.webm",
+   "codec": "vp09.00.51.08",
+   "width": 3840,
+   "height": 2160,
+   "fps": 120,
+   "hdr": false,
+   "bitrate": 33232757
+  },
+  {
+   "file": "demo-2160p60-h264.mp4",
+   "codec": "avc1.640034",
+   "width": 3840,
+   "height": 2160,
+   "fps": 60,
+   "hdr": false,
+   "bitrate": 29833307
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Course de nuit sous la pluie",
+   "start": 0,
+   "end": 24,
+   "caption": "Couleurs éclatantes",
+   "detail": "Néons, reflets et lumières vives sur fond sombre"
+  },
+  {
+   "title": "Vol rasant dans un canyon",
+   "start": 24,
+   "end": 46,
+   "caption": "Vitesse et netteté",
+   "detail": "Paysage qui défile, détails nets en mouvement"
+  },
+  {
+   "title": "Forêt à l'aube",
+   "start": 46,
+   "end": 68,
+   "caption": "Finesse des détails",
+   "detail": "Herbe, feuillage, brume et rayons de soleil"
+  },
+  {
+   "title": "Couloir de station spatiale",
+   "start": 68,
+   "end": 86,
+   "caption": "Noirs profonds et contraste",
+   "detail": "Scène très sombre, lumières ponctuelles"
+  },
+  {
+   "title": "Bataille spatiale",
+   "start": 86,
+   "end": 108,
+   "caption": "Réactivité",
+   "detail": "Action rapide, explosions, champ d'étoiles"
+  },
+  {
+   "title": "Fluidité 60 / 120 images par seconde",
+   "start": 108,
+   "end": 120,
+   "caption": "Fluidité haute fréquence",
+   "detail": "Comparez le haut (120 i/s) et le bas (60 i/s)",
+   "liveHz": true
+  }
+ ]
+}
