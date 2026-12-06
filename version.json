@@ -1,13 +1,31 @@
 {
-  "version": "1.0.7",
-  "sha256": "b5a6c0ee7ef88717a1a9411931a7bfdc1c681dfeed61403e44b206c0832a7ebd",
+  "version": "1.0.9",
+  "sha256": "04945f2b3bfb5be49a02975e8a3160ce225da4228fb8bf86766e53f70ad55c70",
   "file": "update.zip",
   "parts": [
     "update.zip.001",
     "update.zip.002"
   ],
-  "date": "2026-12-06T01:22:14.0192111Z",
+  "date": "2026-12-06T10:16:38.1659464Z",
   "media": [
+    {
+      "name": "demo-1080p120-h264.mp4",
+      "sha256": "90b9744d4ab591015e5a0b378deb96355cc105a128cd1a501ca9657ef1ee8fcc",
+      "size": 121750623,
+      "parts": [
+        "demo-1080p120-h264.mp4.001",
+        "demo-1080p120-h264.mp4.002"
+      ]
+    },
+    {
+      "name": "demo-1080p60-h264.mp4",
+      "sha256": "881c29b0deb999a330d8de66e18d355706b0a6a81573b5b3eb0443c232a00064",
+      "size": 96268715,
+      "parts": [
+        "demo-1080p60-h264.mp4.001",
+        "demo-1080p60-h264.mp4.002"
+      ]
+    },
     {
       "name": "demo-2160p120-av1.mp4",
       "sha256": "4bb2552a60264557c9e55eeafb2739936a22ae1ec217b4957ef3964ab2f731a5",
@@ -47,8 +65,8 @@
     },
     {
       "name": "demo.json",
-      "sha256": "90d596103178fe76ebe4bc0e5040f25569e0e08bcfa641014a97111a8c4062cb",
-      "size": 1721,
+      "sha256": "8c535907dba25517649809f91c312afc2797921e62088af2e3537c5ab804c5c5",
+      "size": 2047,
       "parts": [
         "demo.json.001"
       ]

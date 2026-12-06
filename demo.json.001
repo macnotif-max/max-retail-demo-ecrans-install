@@ -29,6 +29,24 @@
    "fps": 60,
    "hdr": false,
    "bitrate": 29833307
+  },
+  {
+   "file": "demo-1080p120-h264.mp4",
+   "codec": "avc1.640034",
+   "width": 1920,
+   "height": 1080,
+   "fps": 120,
+   "hdr": false,
+   "bitrate": 8116708
+  },
+  {
+   "file": "demo-1080p60-h264.mp4",
+   "codec": "avc1.640034",
+   "width": 1920,
+   "height": 1080,
+   "fps": 60,
+   "hdr": false,
+   "bitrate": 6417914
   }
  ],
  "chapters": [
