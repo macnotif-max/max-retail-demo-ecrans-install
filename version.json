@@ -1,12 +1,12 @@
 {
-  "version": "1.0.11",
-  "sha256": "70e91794356f11fbc2c8d91cf9fdfa6749070ff51d60071035dbf86e7bb1360c",
+  "version": "1.0.13",
+  "sha256": "bf3cf6f325da516e02955d7fd53f652aba6c14be37586f62a6afbcd1b5c3eb2c",
   "file": "update.zip",
   "parts": [
     "update.zip.001",
     "update.zip.002"
   ],
-  "date": "2026-12-06T10:46:09.1260576Z",
+  "date": "2026-12-08T13:40:12.3731145Z",
   "media": [
     {
       "name": "demo-1080p120-h264.mp4",
